@@ -107,6 +107,7 @@
   <ul>
     <li>Account information and records: <strong>until you delete your account</strong>.</li>
     <li>When you delete your account in the app, your account, profile photo, movie records and badges are <strong>deleted immediately</strong>.</li>
+    <li>Copies in our provider’s (Supabase’s) backups and system logs stay protected and inaccessible, and are deleted automatically within <strong>1 year</strong>.</li>
     <li>Movies you delete are marked as deleted (so your other devices can remove them) and permanently erased <strong>after 30 days</strong>.</li>
     <li>Accounts that signed in but never accepted the terms are deleted automatically <strong>after 30 days</strong>.</li>
     <li>Support emails are kept for <strong>3 months</strong> after your request is resolved (in case you have follow-up questions), then deleted.</li>
@@ -121,7 +122,7 @@
   <table>
     <tr><th>Provider</th><th>What they do</th><th>Where data is stored</th></tr>
     <tr>
-      <td>Supabase Inc.</td>
+      <td>Supabase Pte. Ltd.</td>
       <td>Sign-in, database and profile photo storage</td>
       <td>Seoul, South Korea (AWS ap-northeast-2)</td>
     </tr>
@@ -129,8 +130,9 @@
   </div>
   <ul>
     <li><strong>If you are in Australia</strong>, your information is disclosed to and stored in <strong>South Korea</strong>.</li>
-    <li>Supabase Inc. is a US company, so its staff in the United States and other countries may access stored data to run, support and secure the service.</li>
-    <li>We take reasonable steps, including our agreement with Supabase, to make sure your information is handled in a way that is consistent with the APPs.</li>
+    <li>Supabase Pte. Ltd. is a Singapore company. Supabase, its affiliates and sub-processors (for example in Singapore and the United States) may access stored data to run, support and secure the service. See the <a href="https://supabase.com/legal/customer-resources/subprocessor-list">Supabase sub-processor list</a>.</li>
+    <li>Supabase runs its servers on Amazon Web Services, Inc. (AWS); your data stays in the AWS Seoul region.</li>
+    <li>We take reasonable steps, including Supabase’s terms and data processing addendum (DPA), to make sure your information is handled in a way that is consistent with the APPs.</li>
   </ul>
 
   <h2>8. Other services that receive data</h2>
@@ -156,8 +158,23 @@
   <ul>
     <li>All connections are encrypted (HTTPS/TLS).</li>
     <li>Row Level Security in our database means each user can only read and write their own data.</li>
-    <li>Admin access is kept to a minimum and monitored.</li>
+    <li>Only the operator has admin access, protected by two-factor authentication. Access logs are kept and reviewed.</li>
     <li>We apply security updates and check for vulnerabilities.</li>
+    <li>Data is stored in AWS data centres with controlled physical access. We don’t keep personal information on personal devices or paper.</li>
+  </ul>
+
+  <h2>11a. Cookies and on-device storage</h2>
+  <ul>
+    <li>We don’t use web cookies.</li>
+    <li>The app stores your sign-in session, settings (such as app language and filter order) and an offline copy of your movie list <strong>on your device</strong>.</li>
+    <li>Signing out or deleting the app removes this. Staying signed in is needed for the app to work.</li>
+  </ul>
+
+  <h2>11b. Other things we don’t do</h2>
+  <ul>
+    <li>We don’t make automated decisions that significantly affect you. Badges are fun features calculated from your records and are never used to restrict your account.</li>
+    <li>We don’t collect sensitive information. Your reviews are private, but please avoid writing sensitive details such as health information in them.</li>
+    <li>We don’t use your information for purposes unrelated to why we collected it.</li>
   </ul>
 
   <h2>12. Data breaches</h2>
@@ -179,6 +196,7 @@
         <li>29 September 2026: first version (Korean)</li>
       </ul>
     </li>
+    <li>Earlier versions are available in the <a href="https://github.com/younghee-park-dev/movietier-legal/commits/main/privacy_en.html">change history</a>.</li>
   </ul>
   <p class="meta">If the Korean and English versions differ, the Korean version applies to users in Korea, and this English version applies to users elsewhere.</p>
 </body>
